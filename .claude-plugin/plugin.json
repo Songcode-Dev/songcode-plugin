@@ -1,0 +1,22 @@
+{
+  "name": "songcode",
+  "displayName": "Songcode",
+  "version": "1.0.0",
+  "description": "Let your agent make music. Songcode writes every song as code in ode and plays it with synths and recorded instruments: no audio model, nothing trained on anyone's music, and every note stays editable.",
+  "author": {
+    "name": "Songcode",
+    "email": "hello@songco.de",
+    "url": "https://songco.de"
+  },
+  "homepage": "https://songco.de",
+  "license": "MIT",
+  "keywords": [
+    "music",
+    "songs",
+    "composition",
+    "midi",
+    "code"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://songco.de/privacy#connections"
+}

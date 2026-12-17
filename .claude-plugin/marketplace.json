@@ -1,0 +1,15 @@
+{
+  "name": "songcode",
+  "owner": {
+    "name": "Songcode",
+    "email": "hello@songco.de"
+  },
+  "plugins": [
+    {
+      "name": "songcode",
+      "source": "./",
+      "description": "Let your agent make music. Songcode writes every song as code in ode and plays it with synths and recorded instruments: no audio model, nothing trained on anyone's music, and every note stays editable."
+    }
+  ],
+  "description": "Songcode for Claude: let your agent make music, written as code."
+}

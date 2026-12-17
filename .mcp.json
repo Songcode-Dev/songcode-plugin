@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "songcode": {
+      "type": "http",
+      "url": "https://studio.songco.de/mcp"
+    }
+  }
+}
