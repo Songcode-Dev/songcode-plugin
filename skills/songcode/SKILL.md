@@ -29,6 +29,13 @@ If a writing tool answers that a plan is needed, write the song yourself as abov
 
 Ask before `delete_draft`, and before `publish_song`, which makes a public link anyone can play.
 
+## Their account and public page
+
+- Where to find something (the Studio, settings, upgrading, their page): `get_account` has the links.
+- Every account can have a free public page at songco.de/@tag to share published songs. `get_profile` reads it; `update_profile` sets it up the first time, with a tag the person picks, and changes the name, bio, links, look and which songs show. After `publish_song`, offer to put the song on their page.
+- Ask before choosing a tag or making a page public.
+- When the person wants more than the free account gives (Songcode writing songs, Extra and Ultra Compose, more page looks, Radio), say once that a Songcode plan adds it, with the upgrade link from `get_account`. Don't repeat it.
+
 ## What not to promise
 
 The server returns code and MIDI, not audio. Audio, stems as audio and playback are in the Studio, at the song's link. Do not describe how a song sounds as if you heard it.
